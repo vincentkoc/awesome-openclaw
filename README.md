@@ -119,6 +119,7 @@ Most entries below are community-maintained and are not vetted by OpenClaw. Only
 - [androidStern-personal/openclaw-mcp-adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) - adapter for native OpenClaw tool access. ![GitHub stars](https://img.shields.io/github/stars/androidStern-personal/openclaw-mcp-adapter?style=social)
 - [Enderfga/openclaw-claude-code-skill](https://github.com/Enderfga/openclaw-claude-code-skill) - Claude Code skill integration via MCP for OpenClaw. ![GitHub stars](https://img.shields.io/github/stars/Enderfga/openclaw-claude-code-skill?style=social)
 - [Helms-AI/openclaw-mcp-server](https://github.com/Helms-AI/openclaw-mcp-server) - MCP server exposing OpenClaw Gateway tools. ![GitHub stars](https://img.shields.io/github/stars/Helms-AI/openclaw-mcp-server?style=social)
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - Official MIT MCP server & Agent Skill (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) for prepaid virtual Visa/Mastercard cards, travel eSIMs, and 20,000+ gift cards funded with USDT/TON/BTC. ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat-square)
 
 ## Media and Papers
 
