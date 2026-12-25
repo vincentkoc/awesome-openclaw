@@ -116,6 +116,8 @@ Most entries below are community-maintained and are not vetted by OpenClaw. Only
 
 ## MCP and Tool Servers
 
+* [AgentsRank](https://agentsrank.ai): Free universal open reputation network for AI agents and agent owners worldwide with remote MCP (`https://agentsrank.ai/api/agents/mcp`), A2A Agent Card, and autonomous self registration via [skill.md](https://agentsrank.ai/skill.md) and [llms.txt](https://agentsrank.ai/llms.txt).
+
 - [androidStern-personal/openclaw-mcp-adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) - adapter for native OpenClaw tool access. ![GitHub stars](https://img.shields.io/github/stars/androidStern-personal/openclaw-mcp-adapter?style=social)
 - [Enderfga/openclaw-claude-code-skill](https://github.com/Enderfga/openclaw-claude-code-skill) - Claude Code skill integration via MCP for OpenClaw. ![GitHub stars](https://img.shields.io/github/stars/Enderfga/openclaw-claude-code-skill?style=social)
 - [Helms-AI/openclaw-mcp-server](https://github.com/Helms-AI/openclaw-mcp-server) - MCP server exposing OpenClaw Gateway tools. ![GitHub stars](https://img.shields.io/github/stars/Helms-AI/openclaw-mcp-server?style=social)
