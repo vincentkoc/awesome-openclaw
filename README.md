@@ -117,6 +117,7 @@ Most entries below are community-maintained and are not vetted by OpenClaw. Only
 ## MCP and Tool Servers
 
 - [androidStern-personal/openclaw-mcp-adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) - adapter for native OpenClaw tool access. ![GitHub stars](https://img.shields.io/github/stars/androidStern-personal/openclaw-mcp-adapter?style=social)
+- [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) - Remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) and unified 306+ model OpenAI/Anthropic gateway with ready-to-use OpenClaw config (`npx veselo-ai config openclaw`).
 - [Enderfga/openclaw-claude-code-skill](https://github.com/Enderfga/openclaw-claude-code-skill) - Claude Code skill integration via MCP for OpenClaw. ![GitHub stars](https://img.shields.io/github/stars/Enderfga/openclaw-claude-code-skill?style=social)
 - [Helms-AI/openclaw-mcp-server](https://github.com/Helms-AI/openclaw-mcp-server) - MCP server exposing OpenClaw Gateway tools. ![GitHub stars](https://img.shields.io/github/stars/Helms-AI/openclaw-mcp-server?style=social)
 
