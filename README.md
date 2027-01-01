@@ -119,6 +119,7 @@ Most entries below are community-maintained and are not vetted by OpenClaw. Only
 - [androidStern-personal/openclaw-mcp-adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) - adapter for native OpenClaw tool access. ![GitHub stars](https://img.shields.io/github/stars/androidStern-personal/openclaw-mcp-adapter?style=social)
 - [Enderfga/openclaw-claude-code-skill](https://github.com/Enderfga/openclaw-claude-code-skill) - Claude Code skill integration via MCP for OpenClaw. ![GitHub stars](https://img.shields.io/github/stars/Enderfga/openclaw-claude-code-skill?style=social)
 - [Helms-AI/openclaw-mcp-server](https://github.com/Helms-AI/openclaw-mcp-server) - MCP server exposing OpenClaw Gateway tools. ![GitHub stars](https://img.shields.io/github/stars/Helms-AI/openclaw-mcp-server?style=social)
+- [richardor/freekithub-skill](https://github.com/richardor/freekithub-skill) - Agent Skill and zero-dependency MCP server (local stdio, or remote Streamable HTTP at `https://freekithub.com/mcp`) that finds the right page among 81 privacy-first browser tools in 19 languages, such as PDF compression, a natural-language PDF workflow, and JSON/SRT batch translation, and runs 22 offline JSON and text helpers. ![GitHub stars](https://img.shields.io/github/stars/richardor/freekithub-skill?style=social)
 
 ## Media and Papers
 
